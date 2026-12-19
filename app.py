@@ -9,7 +9,7 @@ PRODUCTS = [
 
 @app.route("/")
 def home():
-    return "BrightCart is running"
+    return "BrightCart is running (v1.1)"
 
 @app.route("/products")
 def products():
